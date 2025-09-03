@@ -1,0 +1,13 @@
+.pie{
+    height: 100px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.pie img{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+}

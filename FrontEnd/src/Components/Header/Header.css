@@ -1,0 +1,23 @@
+.encabezado {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.encabezado img {
+    width: auto;
+    height: 80px;
+}
+
+.menu {
+    line-height: 80px;
+    margin-right: 15px;
+}
+
+.menu a {
+    margin-left: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(65, 64, 64);
+}
+
