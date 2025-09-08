@@ -1,19 +1,14 @@
 import { useState } from 'react'
 import './Main.css'
+import {db} from "../../static/Arrays"
 
 
 function Main() {
-  const [Nombre, setNombre] = useState("");
-  const HandleInput = (e) => {
-    console.log(e);
-    setNombre(e.target.value);
-  }
   return (
     <>
-      <label htmlFor="">
-      </label><input type="text" value={Nombre} onChange={HandleInput}/>
-      <button>Verificar</button>
-      <Arrays />
+      <div className="Contendor_api">
+        {db}
+      </div>
     </>
   )
 }
